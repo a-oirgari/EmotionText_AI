@@ -1,6 +1,5 @@
 import json
 import time
-
 import keras
 
 from src.cleaning import clean_dataframe
